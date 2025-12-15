@@ -1,0 +1,73 @@
+# Build / output
+bin/
+obj/
+out/
+artifacts/
+
+# VS, Rider, IDE
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+project.lock.json
+*.props.user
+
+# Rider
+.idea/
+*.sln.iml
+
+# Logs and databases
+*.log
+*.sqlite
+*.mdf
+*.ldf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Certificates and keys
+*.pfx
+*.p12
+*.key
+
+# Publish and deployment
+*.Publish.xml
+publish/
+*.deploysettings
+
+# Test results
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# Azure / local settings
+secrets.json
+appsettings.*.Local.json
+appsettings.*.Secrets.json
+appsettings.Development.json
+appsettings.json
+
+# User-specific files
+*.userprefs
+*.bak
+
+# Ignore compiled javascript/minified (if present)
+node_modules/
+dist/
+
+# Ignore Visual Studio Code workspace state
+*.code-workspace
